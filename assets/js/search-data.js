@@ -196,6 +196,11 @@ ninja.data = [{
           description: "",
           section: "News",handler: () => {
               window.location.href = "/news/eiml-workshop-eurips/";
+            },},{id: "riss-ai-alignment-and-economic-incentives",
+          title: 'AI Alignment and Economic Incentives',
+          description: "",
+          section: "Riss",handler: () => {
+              window.location.href = "/riss/inbal-talgam-cohen/";
             },},{id: "riss-the-relative-value-of-prediction",
           title: 'The relative value of prediction',
           description: "",
