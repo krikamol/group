@@ -6,7 +6,7 @@ speaker_name: "Martin Pawelczyk"
 speaker_title: "Assistant Professor for Responsible AI at the University of Vienna"
 date_in_string: "2026-11-11"
 time_in_string: "14:30 (CET)"
-zoom_url: https://cispa-de.zoom-x.de/j/61708401597
+location: '<a href="https://www.youtube.com/watch?v=Wv59yh_zou4">Youtube Video</a>'
 keywords: Data Mixing, Language Model Pretraining, Optimal Experimental Design
 image: "assets/img/riss-speakers/martin-pawelczyk.jpg"
 sort_key: "2026-11-11"
