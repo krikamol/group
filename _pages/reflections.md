@@ -22,7 +22,7 @@ permalink: /reflections/
 </style>
 
 ## 2026
-
+<br>
 <div class="reflection-meta">
   <span>
     <i class="fa-regular fa-calendar-days"></i>
@@ -48,7 +48,7 @@ permalink: /reflections/
 <p>Krikamol Muandet</p>
 
 ## 2025
-
+<br>
 <div class="reflection-meta">
   <span>
     <i class="fa-regular fa-calendar-days"></i>
