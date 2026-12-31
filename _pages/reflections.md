@@ -21,7 +21,7 @@ permalink: /reflections/
 }
 </style>
 
-### 2026
+## 2026
 
 <div class="reflection-meta">
   <span>
@@ -47,7 +47,7 @@ Happy New Year 2027!
 Best wishes,
 Krikamol Muandet
 
-### 2025
+## 2025
 
 <div class="reflection-meta">
   <span>
@@ -73,7 +73,7 @@ So if you haven’t already, this might be a good moment to pause and reflect on
 Krikamol Muandet
 28.12.2025, Oslo, Norway
 
-### 2024
+## 2024
 
 Dear current and former members of the RI lab,
 
