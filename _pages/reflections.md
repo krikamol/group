@@ -60,25 +60,25 @@ permalink: /reflections/
   </span>
 </div>
 
-As this year draws to a close, it’s a good moment to reflect on what we’ve achieved together as a team. I’d like to sincerely thank and congratulate everyone for our shared accomplishments: welcoming new team members (Julian, Joseph, Rajeev, Monseej, Shao-Yun, and Shakhriyor), publishing our research at top-tier venues such as ICML, NeurIPS, UAI, and AISTATS, and hosting talented visitors including Amine, Majeed, and many others. Alan’s departure to start his own research group also marked an important milestone for our group, reflecting how deeply we value nurturing the next generation of world-class researchers alongside producing world-class research. None of this would have been possible without your dedication, creativity, and hard work. Thank you all for an outstanding year.
+<p>As this year draws to a close, it’s a good moment to reflect on what we’ve achieved together as a team. I’d like to sincerely thank and congratulate everyone for our shared accomplishments: welcoming new team members (Julian, Joseph, Rajeev, Monseej, Shao-Yun, and Shakhriyor), publishing our research at top-tier venues such as ICML, NeurIPS, UAI, and AISTATS, and hosting talented visitors including Amine, Majeed, and many others. Alan’s departure to start his own research group also marked an important milestone for our group, reflecting how deeply we value nurturing the next generation of world-class researchers alongside producing world-class research. None of this would have been possible without your dedication, creativity, and hard work. Thank you all for an outstanding year.</p>
 
-If there is one guiding principle I’ve tried to follow, it’s a simple one: to bring together thoughtful, dedicated people and give them the space and trust to do meaningful work. Being part of this group is something to be proud of, and I don’t take lightly the fact that many talented people are interested in working with us. This also reflects the trust I place in you, your ideas, your judgment, and your potential to build something meaningful together. I hope you can feel and share that trust in yourselves as well, as it lies at the heart of the values we try to live by as a team (https://ri-lab.org/values/).
+<p>If there is one guiding principle I’ve tried to follow, it’s a simple one: to bring together thoughtful, dedicated people and give them the space and trust to do meaningful work. Being part of this group is something to be proud of, and I don’t take lightly the fact that many talented people are interested in working with us. This also reflects the trust I place in you, your ideas, your judgment, and your potential to build something meaningful together. I hope you can feel and share that trust in yourselves as well, as it lies at the heart of the values we try to live by as a team (https://ri-lab.org/values/).</p>
 
-However, as our list of accomplishments grows, so too does the need to stay attentive to the quiet companion that always walks alongside us: our own ego. The further we go down this path, the more often we encounter people whose success can make us feel small. No matter how well things are going, our ego has a way of comparing, measuring, and convincing us that we are not enough, just as others may feel the same when they compare themselves to us.
+<p>However, as our list of accomplishments grows, so too does the need to stay attentive to the quiet companion that always walks alongside us: our own ego. The further we go down this path, the more often we encounter people whose success can make us feel small. No matter how well things are going, our ego has a way of comparing, measuring, and convincing us that we are not enough, just as others may feel the same when they compare themselves to us.</p>
 
-This cycle can go on endlessly if we let it, but our time does not. That is why it’s important to keep reminding ourselves of what has truly carried us this far: our hard work, our care for the work itself, and not our ego. Each of us has a unique potential and a path that only we can walk, which also means that we are the only ones who can meaningfully set the terms by which we measure our lives. Especially given what is happening in our field right now, I find it more important than ever to hold on to euthymia, what Seneca described as a quiet steadiness of mind that comes from knowing one’s own path and staying with it, even as many others intersect and compete for our attention. In the end, it’s not about having more papers than others. It’s about being true to who you are, and doing your work as well as you can, without losing yourself to the noise that pulls you away from it.
+<p>This cycle can go on endlessly if we let it, but our time does not. That is why it’s important to keep reminding ourselves of what has truly carried us this far: our hard work, our care for the work itself, and not our ego. Each of us has a unique potential and a path that only we can walk, which also means that we are the only ones who can meaningfully set the terms by which we measure our lives. Especially given what is happening in our field right now, I find it more important than ever to hold on to euthymia, what Seneca described as a quiet steadiness of mind that comes from knowing one’s own path and staying with it, even as many others intersect and compete for our attention. In the end, it’s not about having more papers than others. It’s about being true to who you are, and doing your work as well as you can, without losing yourself to the noise that pulls you away from it.</p>
 
-So if you haven’t already, this might be a good moment to pause and reflect on what truly matters to you. I wish you all a peaceful and restorative holiday, and I look forward to continuing our journey together in 2026.
+<p>So if you haven’t already, this might be a good moment to pause and reflect on what truly matters to you. I wish you all a peaceful and restorative holiday, and I look forward to continuing our journey together in 2026.</p>
 
-Krikamol Muandet
+<p>Krikamol Muandet</p>
 
 ## 2024
 
-Dear current and former members of the RI lab,
+<p>Dear current and former members of the RI lab,</p>
 
-As 2024 comes to a close, I want to thank you for your trust, hard work, and dedication. It's been a privilege to work alongside and learn from such a great team. Looking ahead to 2025, I'm excited to continue working together.
+<p>As 2024 comes to a close, I want to thank you for your trust, hard work, and dedication. It's been a privilege to work alongside and learn from such a great team. Looking ahead to 2025, I'm excited to continue working together.</p>
 
-Wishing you a wonderful start to the new year and a successful 2025.
+<p>Wishing you a wonderful start to the new year and a successful 2025.</p>
 
-Best wishes,
-Krikamol Muandet
+<p>Best wishes,</p>
+<p>Krikamol Muandet</p>
