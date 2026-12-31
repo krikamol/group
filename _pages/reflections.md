@@ -25,11 +25,11 @@ permalink: /reflections/
 
 <div class="reflection-meta">
   <span>
-    <i class="far fa-calendar-alt"></i>
+    <i class="fa-regular fa-calendar-days"></i>
     31 December 2026
   </span>
   <span>
-    <i class="fas fa-map-marker-alt"></i>
+    <i class="fa-solid fa-location-dot"></i>
     Songkhla, Thailand
   </span>
 </div>
@@ -51,11 +51,11 @@ permalink: /reflections/
 
 <div class="reflection-meta">
   <span>
-    <i class="far fa-calendar-alt"></i>
+    <i class="fa-regular fa-calendar-days"></i>
     28 December 2025
   </span>
   <span>
-    <i class="fas fa-map-marker-alt"></i>
+    <i class="fa-solid fa-location-dot"></i>
     Oslo, Norway
   </span>
 </div>
