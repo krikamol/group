@@ -6,6 +6,17 @@ permalink: /reflections/
 
 ### 2026
 
+<div class="reflection-meta">
+  <span>
+    <i class="far fa-calendar-alt"></i>
+    31 December 2026
+  </span>
+  <span>
+    <i class="fas fa-map-marker-alt"></i>
+    Songkhla, Thailand
+  </span>
+</div>
+
 As 2026 draws to a close, it is time to celebrate our collective achievements and reflect on all that we have accomplished together over the past year. 
 
 One question I have continued to grapple with this year is how to sustain productivity in creative endeavours such as research. Over the years, I have come to realise that working more does not necessarily mean achieving more, simply because creativity and innovation are not linear functions of the effort we invest. If we begin to treat research like an assembly line, where output scales with the size of the workforce, we risk producing more of the same rather than generating genuinely new ideas. The result may be a steady stream of papers with incremental contributions at the expense of transformative ideas and novel insights that advance the field. Yet, we have witnessed a growing culture of competition on social media over the number of papers accepted at conferences, a trend further amplified by the rise of AI agent swarms and their capacity to scale up research output. What concerns me is that, in our pursuit of greater productivity, we may gradually lose sight of what makes research a creative endeavour in the first place.
@@ -18,7 +29,6 @@ Happy New Year 2027!
 
 Best wishes,
 Krikamol Muandet
-31.12.2026, Songkhla, Thailand
 
 ### 2025
 
