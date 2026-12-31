@@ -21,7 +21,7 @@ permalink: /reflections/
 }
 </style>
 
-## 2026
+# 2026
 
 <div class="reflection-meta">
   <span>
@@ -47,7 +47,7 @@ permalink: /reflections/
 <p>Best wishes,</p>
 <p>Krikamol Muandet</p>
 
-## 2025
+# 2025
 
 <div class="reflection-meta">
   <span>
@@ -72,7 +72,7 @@ permalink: /reflections/
 
 <p>Krikamol Muandet</p>
 
-## 2024
+# 2024
 
 <p>Dear current and former members of the RI lab,</p>
 
