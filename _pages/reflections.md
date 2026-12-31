@@ -71,7 +71,6 @@ This cycle can go on endlessly if we let it, but our time does not. That is why 
 So if you haven’t already, this might be a good moment to pause and reflect on what truly matters to you. I wish you all a peaceful and restorative holiday, and I look forward to continuing our journey together in 2026.
 
 Krikamol Muandet
-28.12.2025, Oslo, Norway
 
 ## 2024
 
