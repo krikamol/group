@@ -4,6 +4,23 @@ title: Reflections
 permalink: /reflections/
 ---
 
+<style>
+.reflection-meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+  font-size: 0.85rem;
+  color: #888;
+  margin-top: -0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.reflection-meta i {
+  margin-right: 0.35rem;
+}
+</style>
+
 ### 2026
 
 <div class="reflection-meta">
@@ -31,6 +48,17 @@ Best wishes,
 Krikamol Muandet
 
 ### 2025
+
+<div class="reflection-meta">
+  <span>
+    <i class="far fa-calendar-alt"></i>
+    28 December 2025
+  </span>
+  <span>
+    <i class="fas fa-map-marker-alt"></i>
+    Oslo, Norway
+  </span>
+</div>
 
 As this year draws to a close, it’s a good moment to reflect on what we’ve achieved together as a team. I’d like to sincerely thank and congratulate everyone for our shared accomplishments: welcoming new team members (Julian, Joseph, Rajeev, Monseej, Shao-Yun, and Shakhriyor), publishing our research at top-tier venues such as ICML, NeurIPS, UAI, and AISTATS, and hosting talented visitors including Amine, Majeed, and many others. Alan’s departure to start his own research group also marked an important milestone for our group, reflecting how deeply we value nurturing the next generation of world-class researchers alongside producing world-class research. None of this would have been possible without your dedication, creativity, and hard work. Thank you all for an outstanding year.
 
